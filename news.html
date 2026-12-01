@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>News&published</title>
+    
+    <link rel="stylesheet" href="style.css">
+    
+    <style>
+        body {
+            font-family: sans-serif;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        
+        .main-wrapper {
+            max-width: 1200px;
+            width: 100%;
+        }
+
+        .page-content {
+            display: flex;
+            gap: 40px;
+            padding: 20px;
+        }
+        
+        .sidebar {
+            width: 300px;
+        }
+        
+        .sidebar ul {
+            list-style-type: none;
+            padding: 0;
+        }
+        
+        .sidebar li {
+            margin-bottom: 15px;
+        }
+        
+        .sidebar a {
+            display: block;
+            padding: 10px 15px;
+            background-color: #f0f0f0;
+            text-decoration: none;
+            color: #333;
+            border-radius: 5px;
+            transition: background-color 0.3s;
+        }
+        
+        .sidebar a:hover {
+            background-color: #ddd;
+        }
+        
+        .content-box {
+            flex-grow: 1;
+            max-width: 600px;
+            height: 500px;
+            padding: 20px;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            background-color: #f9f9f9;
+            overflow-y: auto;
+        }
+
+        .back-button {
+            display: inline-block;
+            margin-bottom: 10px;
+            padding: 8px 15px;
+            background-color: #007BFF;
+            color: #fff;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+        .back-button:hover {
+            background-color: #0056b3;
+        }
+    </style>
+</head>
+<body>
+    <div class="main-wrapper">
+        <header>
+            <div class="header-container">
+                <img src="images/onyang.png" alt="onyang.png">
+                <h1>Onyang International Trade Ltd</h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">HomePage</a></li>
+                    <li><a href="about.html">About us</a></li>
+                    <li><a href="products.html">Product</a></li>
+                    <li><a href="news.html">News</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <div class="page-content">
+            <div class="sidebar">
+                <h2>News and Published</h2>
+                <ul>
+                    <li><a href="#" data-product="product1">Aroma of Oak</a></li>
+                    <li><a href="#" data-product="product2">Oak and Liquor</a></li>
+                    <li><a href="#" data-product="product3">Barrels Chips&Blocks</a></li>
+                    <li><a href="#" data-product="product4">Barrel Introduction</a></li>
+                </ul>
+            </div>
+
+            <div class="content-box" id="product-content">
+                <p>Please choose on the left</p>
+            </div>
+        </div>
+        
+        <div>
+            <a href="index.html" class="back-button">Back to Homepage</a>
+        </div>
+
+        <footer>
+            <p>© 2025 OnyangTrade All Rights Reserved</p>
+        </footer>
+    </div>
+
+    <script>
+        const sidebar = document.querySelector('.sidebar');
+        const contentBox = document.getElementById('product-content');
+
+        const productKnowledge = {
+            product1: `<h3>Oak aroma is complex and varied, depending on the type of oak, its origin, and how it's prepared. The most common aromas come from a few key chemical compounds present in the wood.
+
+Common Aroma Compounds
+The primary aromas you'll find in oak come from several distinct compounds:
+
+Vanillin: This is the same compound found in vanilla beans and gives oak a sweet, vanilla-like aroma. It's especially prominent in American oak.
+
+Oak Lactones: These are responsible for classic "oaky" smells, often described as having notes of coconut 🥥, dill, and fresh wood.
+
+Eugenol and Isoeugenol: These are found in spices like cloves and give oak a distinct clove, smoky, and spicy character.
+
+Factors Affecting Aroma
+The specific aroma profile of oak isn't static; it's heavily influenced by several factors:
+
+Oak Species and Origin
+American Oak (Quercus alba): Known for imparting bolder, sweeter aromas. Its loose grain allows for a faster and more direct flavor transfer, resulting in strong notes of vanilla and coconut.
+
+French Oak (Quercus petraea): Has a tighter grain and offers a more subtle and elegant aroma profile. It contributes delicate notes of baking spices, clove, and toasted nuts.
+
+Barrel Toasting
+Toasting the inside of a barrel changes the wood's chemical composition, significantly altering its aroma.
+
+Light Toast: Enhances a fresh, raw wood character and highlights the oak lactones, leading to more subtle notes of fresh wood and vanilla.
+
+Medium Toast: This is where you get a balance of complexity. The heat breaks down some compounds to create new ones, resulting in a rich bouquet of caramel, coffee, chocolate, and roasted notes.
+
+Heavy Toast: At high temperatures, the wood's structure breaks down further, and new compounds emerge, giving the barrel a more intense aroma of smoky, charcoal, and spice.</p>`,
+            product2: `<h3>The relationship between oak and liquor is a transformative one; the oak barrel isn't just a container, it's a vital ingredient that shapes the final character of the spirit. The process, known as aging or maturation, is a dynamic interaction that can be broken down into three key aspects.
+
+1. Flavor and Aroma Infusion 🥃
+Oak wood contains a complex array of chemical compounds that are extracted by the liquor over time. The specific flavors depend on the type of oak and how the barrel is prepared.
+
+
+American Oak is known for imparting bold, sweeter notes of vanilla, coconut, and dill. This is largely due to compounds like vanillin and oak lactones.
+
+French Oak has a tighter grain and contributes more subtle, elegant flavors such as clove, cinnamon, and baking spices.
+
+The most dramatic flavor changes come from toasting the inside of the barrel. Heating the wood caramelizes its natural sugars and breaks down other compounds, introducing rich aromas of caramel, roasted nuts, and chocolate to the spirit.
+
+2. Maturation and Oxidation
+Oak is porous, allowing a small amount of oxygen to slowly seep into the barrel. This controlled exposure to air is crucial for maturation. It's like letting the spirit "breathe."
+
+This slow oxidation mellows the raw, often harsh flavors of a young spirit, making it smoother and more refined. It also helps create new, complex aromas and flavors that wouldn't develop otherwise. For many whiskies, this process is essential to transform a clear, fiery distillate into a soft, complex, and drinkable liquor.
+
+3. Color and Texture
+Liquors like whiskey, brandy, and rum are often clear when they are first distilled. Oak plays a direct role in giving them their beautiful amber and golden hues. The color is drawn from the wood itself as the liquid ages.
+
+Beyond color, oak also significantly impacts the spirit's texture. Compounds called tannins are extracted from the wood, which provide body and structure to the liquor. They interact with other components to give the spirit a smoother, richer, and more luxurious feel on the palate. The longer the liquor stays in the barrel, the more pronounced these changes can becom</p>`,
+            product3: `<h3>In distilleries, oak is used in various forms to age spirits, with each method offering a different balance of time, cost, and flavor.
+
+Oak Barrels
+Oak barrels are the traditional and most respected method for aging spirits like whiskey, brandy, and rum. The barrel's staves allow for a slow, controlled interaction between the liquid and the wood. This process, which can take years or even decades, provides a balanced infusion of flavor, color, and structure. It also facilitates crucial micro-oxidation, which softens the spirit and adds complexity over time. Barrels are the most expensive and time-consuming option, but they are considered essential for creating high-quality, complex aged spirits.
+
+
+Oak Chips
+Oak chips are small pieces of oak wood, often used as a fast, low-cost alternative to barrels. They have a high surface-area-to-volume ratio, which allows for a very rapid extraction of oak flavors—sometimes in just weeks or months. Because of their small size, they do not provide the slow micro-oxidation benefits of a full barrel. Oak chips are often used by producers to quickly add notes of vanilla, caramel, or spice to a spirit, but they are not typically associated with the development of a complex, well-rounded character.
+
+Oak Blocks
+Oak blocks (also known as staves or dominoes) are a middle ground between barrels and chips. They are larger than chips, providing a more gradual and controlled release of flavors. While still much faster and less expensive than a full barrel, blocks allow for a more nuanced aging process than chips. They can be placed directly into a tank of spirits, offering a compromise that delivers some of the maturation benefits of a barrel without the significant time or financial investment.</p>`,
+product4:` <h3>The production of an oak barrel is a meticulous craft, often performed by a master cooper. The process transforms rough-cut oak into a vessel that will impart its unique character to a spirit for years.
+
+1. Sourcing and Seasoning the Oak
+The journey begins by selecting the right oak species from specific regions, such as France or the United States. The logs are then split, not sawn, into long, narrow planks called staves. These staves must be seasoned to reduce moisture and leach out harsh, bitter tannins. The traditional method is air drying outdoors for 1 to 3 years, allowing the wood to naturally develop desirable compounds. Some producers use faster kiln drying, but this method is generally considered less effective at developing flavor.
+
+2. Shaping and Assembling the Barrel
+Once seasoned, the staves are precisely shaped and beveled so they will fit together perfectly. The cooper then begins the process of raising the barrel, arranging the staves inside a temporary metal hoop to form the rough shape. The staves are softened with steam or fire, which makes the wood pliable enough to be bent inward and shaped into the barrel's distinctive bulging form.
+
+3. Toasting the Interior
+This is a critical step for flavor. The inside of the barrel is toasted over a fire, a process that determines the aroma and flavor profile the barrel will impart. The cooper carefully controls the heat and duration to achieve a specific level of toast—light, medium, or heavy. . Toasting caramelizes the wood's natural sugars, breaks down harsh compounds, and creates new aromatic notes like vanilla, caramel, and spice.
+
+4. Finishing the Barrel
+After toasting, the barrel is fitted with a permanent set of metal hoops to hold its shape. The cooper then crafts the barrel heads, which are circular pieces of wood that seal the top and bottom. These are carefully fitted into grooves cut into the staves. Finally, the cooper drills a hole for the bung (the stopper), sands the exterior, and performs a final quality check to ensure the barrel is airtight and ready to be filled with spirits.</h3>,
+<p><b></b>...</p>`
+        };
+
+        sidebar.addEventListener('click', function(event) {
+            if (event.target.tagName === 'A') {
+                event.preventDefault();
+                const productKey = event.target.getAttribute('data-product');
+
+                if (productKnowledge[productKey]) {
+                    contentBox.innerHTML = productKnowledge[productKey];
+                } else {
+                    contentBox.innerHTML = `<p></p>`;
+                }
+            }
+        });
+    </script>
+</body>
+</html>
