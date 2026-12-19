@@ -4,9 +4,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Onyang International Trade Ltd - 主页</title>
-    
+
     <link rel="stylesheet" href="style.css">
-    
+
     <style>
         body {
             font-family: sans-serif;
@@ -27,14 +27,92 @@
             text-align: center;
             line-height: 1.6;
         }
-        
+
         .content h1 {
             color: #333;
         }
-        
+
+        .hero-image {
+            display: block;
+            width: 100%;
+            max-width: 800px;
+            height: auto;
+            margin: 0 auto;
+        }
+
+        .header-container {
+            flex-wrap: wrap;
+            gap: 15px;
+            padding: 0 16px;
+        }
+
+        .header-container img {
+            flex: 0 0 auto;
+            max-width: 100%;
+            height: 50px;
+            margin-right: 0;
+            object-fit: contain;
+        }
+
+        .header-container h1 {
+            font-size: clamp(1.25rem, 4vw, 2rem);
+            line-height: 1.2;
+        }
+
+        .main-wrapper header nav ul {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 4px 20px;
+            margin: 0;
+            padding: 0 12px;
+        }
+
+        .main-wrapper header nav ul li {
+            display: block;
+            margin: 0;
+        }
+
+        .main-wrapper header nav a {
+            display: inline-block;
+            padding: 8px 4px;
+        }
+
         footer {
             margin-top: 20px;
             padding: 1rem 0;
+        }
+
+        @media (max-width: 600px) {
+            .header-container {
+                gap: 8px;
+                margin-bottom: 8px;
+            }
+
+            .header-container h1 {
+                font-size: clamp(1.2rem, 5vw, 1.5rem);
+                text-align: center;
+            }
+
+            .main-wrapper header nav ul {
+                gap: 2px 8px;
+            }
+
+            .main-wrapper header nav a {
+                padding: 10px 6px;
+            }
+
+            .content {
+                padding: 16px;
+            }
+
+            .content h1 {
+                font-size: clamp(1.5rem, 6vw, 2rem);
+            }
+
+            footer {
+                padding: 1rem 12px;
+            }
         }
     </style>
 </head>
@@ -42,7 +120,7 @@
     <div class="main-wrapper">
         <header>
             <div class="header-container">
-                <img src="images/onyang.png" alt="onyang.png">
+                <img src="images/onyang.png" alt="Onyang International Trade logo">
                 <h1>Onyang International Trade Ltd</h1>
             </div>
             <nav>
@@ -59,8 +137,7 @@
 
         <div class="content">
             <h1>Welcome to Oak Aroma</h1>
-           <img src="images/aroma.jpg" style="width: 800px; height: 480px; display:block; margin:0 auto;">
-
+            <img class="hero-image" src="images/aroma.jpg" alt="Oak barrel aroma">
         </div>
 
         <footer>
